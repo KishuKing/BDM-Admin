@@ -37,7 +37,7 @@ export const getPendingVendors = async () => {
 };
 
 export const getApprovedUsers = async () => {
-  const { data } = await api.get('/users/approved');
+  const { data } = await api.get('/doctor/approved');
   return data;
 };
 
